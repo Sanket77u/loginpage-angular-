@@ -1,0 +1,51 @@
+
+
+.login-page {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 30px;
+  width: 350px;
+  height: 350px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.15), rgba(255,255,255,0.05));
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+
+  color: white;
+}
+
+
+
+.login {
+  height: 100vh;
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+  background: url('/assets/springgg.jpg') no-repeat center center/cover;
+
+  position: relative;
+}
+
+
+.ant-form-item-explain-error {
+  color: #eb999a !important;
+  font-weight: 500;
+}
+
+.register-page{
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 30px;
+  width: 1150px;
+  height: 550px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.15), rgba(255,255,255,0.05));
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+
+  color: white;
+}
+
